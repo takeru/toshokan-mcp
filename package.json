@@ -1,0 +1,33 @@
+{
+  "name": "toshokan-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --reporter=list",
+    "test:html": "playwright test --reporter=list,html && playwright show-report",
+    "example": "pnpm exec node --loader ts-node/esm src/example.ts",
+    "collect-pages": "pnpm exec node --loader ts-node/esm src/scripts/collect_pages_v1.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^22.15.3",
+    "jsdom": "^26.1.0",
+    "playwright": "^1.52.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "description": "世田谷区立図書館を利用するMCPサーバ",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "fastmcp": "^1.27.0",
+    "zod": "^3.24.4"
+  }
+}

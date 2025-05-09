@@ -1,0 +1,9 @@
+node_modules
+.env
+dist
+playwright-report
+.DS_Store
+.specstory/history/.what-is-this.md
+.cursor/mcp.json
+test-results/
+.xxx*

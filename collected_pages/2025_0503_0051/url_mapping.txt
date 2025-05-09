@@ -1,0 +1,11 @@
+index.html	https://libweb.city.setagaya.tokyo.jp/index?1
+login.html	https://libweb.city.setagaya.tokyo.jp/login?3
+idcheck.html	https://libweb.city.setagaya.tokyo.jp/idcheck?4
+bookdetail.html	https://libweb.city.setagaya.tokyo.jp/bookdetail?5&num=6597612&ctg=1
+reservecart.html	https://libweb.city.setagaya.tokyo.jp/reservecart?6&num=6597612&ctg=1
+bookdetail.html	https://libweb.city.setagaya.tokyo.jp/bookdetail?7&num=6616832&ctg=1
+reservecart.html	https://libweb.city.setagaya.tokyo.jp/reservecart?8&num=6616832&ctg=1
+reservecart.html	https://libweb.city.setagaya.tokyo.jp/reservecart?9
+reservecart.html	https://libweb.city.setagaya.tokyo.jp/reservecart?9
+reserveconfirm.html	https://libweb.city.setagaya.tokyo.jp/reserveconfirm?10
+reservecomplete.html	https://libweb.city.setagaya.tokyo.jp/reservecomplete?11

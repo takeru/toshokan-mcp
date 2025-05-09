@@ -1,0 +1,8 @@
+index.html	https://libweb.city.setagaya.tokyo.jp/index?1
+login.html	https://libweb.city.setagaya.tokyo.jp/login?3
+idcheck.html	https://libweb.city.setagaya.tokyo.jp/idcheck?4
+rentallist.html	https://libweb.city.setagaya.tokyo.jp/rentallist?5
+reservelist.html	https://libweb.city.setagaya.tokyo.jp/reservelist?7
+reservecart.html	https://libweb.city.setagaya.tokyo.jp/reservecart?9
+detailsearch.html	https://libweb.city.setagaya.tokyo.jp/detailsearch?11
+detailresult.html	https://libweb.city.setagaya.tokyo.jp/detailresult?12&target1=1&item1=AB&item2=AB&item3=CD&item4=EF&item5=K&key1=%25E5%259B%25B3%25E6%259B%25B8%25E9%25A4%25A8&comp1=3&comp2=3&comp3=3&comp4=1&comp5=1&cond=1&sort=1&mv=20&buncomp=1&lib&lib2&lib3&mater&mater2&mater3&trguser&retresult=page%3DDETAIL%26buncomp%3D1%26comp1%3D3%26comp2%3D3%26comp3%3D3%26comp4%3D1%26comp5%3D1%26cond%3D1%26item1%3DAB%26item2%3DAB%26item3%3DCD%26item4%3DEF%26item5%3DK%26key1%3D%25E5%259B%25B3%25E6%259B%25B8%25E9%25A4%25A8%26lib%3D%26lib2%3D%26lib3%3D%26mater%3D%26mater2%3D%26mater3%3D%26mv%3D20%26sort%3D1%26target1%3D1%26trguser%3D%26

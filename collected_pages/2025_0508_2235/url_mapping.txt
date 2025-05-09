@@ -1,0 +1,8 @@
+collected_pages/2025_0508_2235/0001_index.html	https://libweb.city.setagaya.tokyo.jp/index?1
+collected_pages/2025_0508_2235/0002_login.html	https://libweb.city.setagaya.tokyo.jp/login?3
+collected_pages/2025_0508_2235/0003_idcheck.html	https://libweb.city.setagaya.tokyo.jp/idcheck?4
+collected_pages/2025_0508_2235/0004_detailresult.html	https://libweb.city.setagaya.tokyo.jp/detailresult?6&target1=1&item1=AB&item2=AB&item3=CD&item4=EF&item5=K&key1=asdfasdf&comp1=3&comp2=3&comp3=3&comp4=1&comp5=1&cond=1&sort=1&mv=20&buncomp=1&lib&lib2&lib3&mater&mater2&mater3&trguser&retresult=page%3DDETAIL%26buncomp%3D1%26comp1%3D3%26comp2%3D3%26comp3%3D3%26comp4%3D1%26comp5%3D1%26cond%3D1%26item1%3DAB%26item2%3DAB%26item3%3DCD%26item4%3DEF%26item5%3DK%26key1%3Dasdfasdf%26lib%3D%26lib2%3D%26lib3%3D%26mater%3D%26mater2%3D%26mater3%3D%26mv%3D20%26sort%3D1%26target1%3D1%26trguser%3D%26
+collected_pages/2025_0508_2235/0005_rentallist.html	https://libweb.city.setagaya.tokyo.jp/rentallist?7
+collected_pages/2025_0508_2235/0006_rentaldetail.html	https://libweb.city.setagaya.tokyo.jp/rentaldetail?8&conum=2264736
+collected_pages/2025_0508_2235/0007_rentalextensionconfirm.html	https://libweb.city.setagaya.tokyo.jp/rentalextensionconfirm?9
+collected_pages/2025_0508_2235/0008_rentalextensioncomplete.html	https://libweb.city.setagaya.tokyo.jp/rentalextensioncomplete?10

@@ -1,0 +1,23 @@
+#!/bin/sh
+
+# .envファイルが存在すれば読み込む
+if [ -f .env ]; then
+  set -a
+  . ./.env
+  set +a
+fi
+
+if [ -z "$NGWORDS" ]; then
+  echo "NGWORDS 環境変数が .env に設定されていません。"
+  exit 1
+fi
+
+IFS=',' read -ra WORDS <<< "$NGWORDS"
+for word in "${WORDS[@]}"; do
+  if git diff --cached --name-only | xargs grep -n "$word" > /dev/null; then
+    echo "ERROR: 禁止された文字列 '$word' が含まれています。コミットできません。"
+    exit 1
+  fi
+done
+
+exit 0 

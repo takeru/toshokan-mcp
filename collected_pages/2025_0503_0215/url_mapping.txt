@@ -1,0 +1,6 @@
+collected_pages/2025_0503_0215/0001_index.html	https://libweb.city.setagaya.tokyo.jp/index?1
+collected_pages/2025_0503_0215/0002_login.html	https://libweb.city.setagaya.tokyo.jp/login?3
+collected_pages/2025_0503_0215/0003_idcheck.html	https://libweb.city.setagaya.tokyo.jp/idcheck?4
+collected_pages/2025_0503_0215/0004_reservedetail.html	https://libweb.city.setagaya.tokyo.jp/reservedetail?5&binum=6616832&ctg=1&rsnum=53885562
+collected_pages/2025_0503_0215/0005_reservecancelconfirm.html	https://libweb.city.setagaya.tokyo.jp/reservecancelconfirm?6
+collected_pages/2025_0503_0215/0006_reservecancelcomplete.html	https://libweb.city.setagaya.tokyo.jp/reservecancelcomplete?7
